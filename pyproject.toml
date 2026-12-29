@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sinophono-core"
+version = "0.1.0"
+description = "Offline IPA normalization and syllable encoding for Chinese dialect research"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+keywords = ["phonology", "Chinese dialects", "IPA", "linguistics"]
+
+[project.urls]
+Repository = "https://github.com/Zhuchen00123/SinoPhono-Core"
+
+[tool.setuptools]
+packages = ["sinophono_core"]
+license-files = ["LICENSE", "NOTICE"]

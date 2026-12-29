@@ -1,0 +1,37 @@
+SinoPhono Core 0.1.0
+
+This standalone MIT distribution contains a subset of the SinoPhono-bench
+transcription code, with a separate package namespace and synthetic examples.
+The copyright and permission notice is in LICENSE. See
+docs/native_table_provenance.md for the native inventory's sources.
+
+Scope of the inherited notice below
+The CLTS/BIPA attribution and the v3 compatibility paths describe the parent
+project. This distribution does not contain, fetch or load CLTS sounds.tsv,
+the v3 engine, external corpora, or the listed parent-project scripts.
+The attribution below is retained for provenance. External resources remain
+under their own licenses.
+
+--------------------------------------------------------------------------
+
+THIRD-PARTY NOTICES AND ATTRIBUTION
+
+1. Cross-Linguistic Transcription Systems (CLTS / BIPA)
+   - Upstream Project: cldf-clts/clts (https://github.com/cldf-clts/clts)
+   - Authors / Maintainers: Johann-Mattis List, Cormac Anderson, Tiago Tresoldi,
+     Christoph Rzymski, Simon Greenhill, and Robert Forkel
+   - License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+     https://creativecommons.org/licenses/by/4.0/
+   - Pinned Data File: data/raw/clts/sounds.tsv
+     Size: 3,102,792 bytes
+     SHA-256: 3bfb07ba8027932d3ab4c48e03da15b2bc555e4b0aaa6487713bd57311d54a3b
+   - Usage Statement: Loaded strictly at runtime via deterministic filtering
+     (`TYPE in {"vowel", "consonant"}`) without modifying upstream CLTS/BIPA
+     grapheme or feature definitions.
+
+2. Clean-Room Implementation Boundary
+   All source modules in `src/phonology_v3/`, audit/materialization scripts in
+   `scripts/{audit_v3_roundtrip,build_v3_split_views,demo_wikihan_v3}.py`, and
+   synthetic tests/fixtures are original MIT-licensed code written from scratch
+   with zero code copied from or runtime imports of `pyclts`, `lingpy`,
+   `sinopy`, `panphon`, or `cddb`.
